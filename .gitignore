@@ -1,0 +1,11 @@
+.venv/
+checkpoints/
+__pycache__/
+*.pyc
+.pytest_cache/
+report/
+results/ctx_*.jsonl
+results/raw_*.jsonl
+results/readcache_*.jsonl
+results/*.log
+.DS_Store
